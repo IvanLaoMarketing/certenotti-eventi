@@ -1,83 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 27/11/2026 22:23 (ora italiana)
+Ultimo aggiornamento: 29/11/2026 08:35 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## NO LIMITS – ANAL PARTY 1° SERATA EVENTO MONDIALE con PAROLACCE e TURPILOQUIO
-
-- **Data:** venerdi 27 novembre 2026
-- **Ora:** 14:00
-
-Per questa serata ogni regola viene messa in discussione,
-ogni tabù diventa una provocazione e la trasgressione è la vera protagonista della notte!
-NO LIMITS è molto più di una festa: è un concentrato esplosivo di  provocazione,
-ironia irriverente e libertà di espressione.
-Una serata estrema, esplicita e dissacrante,
-dove il linguaggio si fa sfacciato e le parolacce non si risparmiano.
-TRASGRESSIONE. PROVOCAZIONE. LIBERTÀ ASSOLUTA.
-NO LIMITS – ANAL PARTY
-La prima serata dell’evento mondiale che celebra la trasgressione e sfida ogni censura.
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-DALLE ORE 21:00 COPPIE 10€
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
-
----
-
-## LOLLIPOP PARTY
-
-- **Data:** sabato 28 novembre 2026
-- **Ora:** 10:00
-
-VOGLIA
-PECCATO
-PRIVÉ
-Una notte Lollipop tutta da assaporare…
-dove gli sguardi diventano tentazioni
-i desideri si fanno più intensi
-e la voglia di trasgredire non conosce limiti
-Lasciati provocare, avvicinati, osa
-Nel Privé tutto può diventare più dolce… oppure decisamente più piccante
-Hai voglia di scoprire quanto può essere dolce la trasgressione?
-Ingresso gratuito per le coppie
-che mettono “PARTECIPO” su A69
-DALLE ORE 20:30
-HAPPY BIRTHDAY GATTA MELINDA
-Festeggiamenti
-Torta e Brindisi per tutti i MAIALONI
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -275,6 +200,42 @@ APERTI DA LUNEDÌ A DOMENICA
 
 ---
 
+## HAPPY B-DAY ALEX & ALICE SHARYBAND OFFICIAL
+
+- **Data:** sabato 5 dicembre 2026
+- **Ora:** 10:00
+
+È IL COMPLEANNO DI ALEX & ALICE!
+E vogliamo festeggiarlo insieme a VOI
+con una notte esplosiva, sensuale e intrigante
+dove il desiderio si intreccia con la musica, il divertimento
+e il piacere di lasciarsi andare alle emozioni
+MUSICA LIVE CON SHARYBAND OFFICIAL!
+Preparati a un irresistibile viaggio musicale tra hit intramontabili degli anni ’70, ’80 e ’90 !
+Dai grandi successi disco che fanno scatenare la pista, ai ritmi travolgenti degli anni ’80,
+fino alle canzoni iconiche degli anni ’90
+TORTA, BRINDISI E TANTE BOLLICINE PER TUTTI!
+Festeggia con noi e lasciati trascinare in un vortice di piacer e!
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
 ## GIORNATA COPPIE GIOVANI OMAGGIO SUPER SPA AUFGUSS DAY
 
 - **Data:** domenica 6 dicembre 2026
@@ -339,6 +300,47 @@ Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
 Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## IMMACOLATO AUFGUSS DAY – LA PURIFICAZIONE DEI PECCATORI
+
+- **Data:** martedi 8 dicembre 2026
+- **Ora:** 10:00
+
+Benvenuti all’ IMMACOLATO AUFGUSS DAY , il giorno in cui anche i peccatori più
+incalliti cercano la redenzione… rigorosamente a colpi di vapore
+Dopo aver peccato tutta la notte, ci si ritrova tra sauna, aufguss e idromassaggio,
+pronti a espiare ogni colpa… o magari a commetterne qualcun’altra
+Il sudore laverà via i peccati
+Il calore scioglierà ogni inibizione
+Tra una gettata di vapore e l’altra chi riuscirà a mantenere un’aria da santarellino
+Ma siamo davvero sicuri che tutti vogliano farsi perdonare
+Oppure qualcuno è già pronto a ricominciare a peccare
+Saune bollenti, rituali avvolgenti, corpi accarezzati dal calore,
+vapori profumati e relax che scioglie ogni tensione.
+Lasciatevi avvolgere dal vapore
+Bruciate i sensi di colpa
+E quando il calore avrà fatto il suo dovere, tra idromassaggio, buffet e brindisi,
+sarà il momento di godersi una giornata di puro piacere
+Una notte per peccare, un giorno per purificarsi…
+e una vita intera per non smettere di tentare
+AMEN… E CHE IL VAPORE SIA CON VOI
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
 APERTI DA LUNEDÌ A DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
