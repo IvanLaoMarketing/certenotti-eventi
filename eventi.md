@@ -1,38 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 29/11/2026 21:37 (ora italiana)
+Ultimo aggiornamento: 30/11/2026 09:34 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## PAELLA A PRANZO & SANGRIA OMAGGIO
-
-- **Data:** domenica 29 novembre 2026
-- **Ora:** 10:00
-
-Avete voglia di qualcosa di più piccante del solito pranzo della domenica?
-Da noi Domenica si brinda, si flirta e si lascia spazio alla trasgressione!
-Una paella da gustare, sangria da condividere
-e un ambiente dove la curiosità incontra la voglia di osare
-Coppie intriganti, single intraprendenti e tanta complicità.
-Sguardi che provocano, sorrisi maliziosi e fantasie da vivere senza falsi pudori.
-COPPIE OMAGGIO dalle 10 alle 15
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -333,6 +303,38 @@ SAUNA E BAGNO TURCO
 VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## DARK PARTY POMPINI AL BUIO
+
+- **Data:** mercoledi 9 dicembre 2026
+- **Ora:** 14:00
+
+PROVOCA
+SEDUCI
+TENTA
+Uno sguardo che sfida. Una presenza che stuzzica la fantasia.
+E quel brivido che nasce quando la tentazione è vicina e il desiderio prende il sopravvento
+Complice il buio, ogni incontro può trasformarsi in un gioco di seduzione,
+ogni gesto in una provocazione, ogni fantasia in una possibilità.
+Al buio, la fantasia non ha bisogno di permesso per accendersi
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
