@@ -1,39 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 30/11/2026 09:34 (ora italiana)
+Ultimo aggiornamento: 01/12/2026 03:21 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## DAY SPA
-
-- **Data:** lunedi 30 novembre 2026
-- **Ora:** 14:00
-
-L’autunno è il momento perfetto per concedersi una pausa…
-Lasciati avvolgere da acqua, relax e benessere,
-in un’atmosfera calda, accogliente e tutta da vivere
-E per chi ama aggiungere un pizzico di pepe ,
-c’è anche il nostro privé, dove lasciarsi andare e vivere momenti davvero speciali
-Stacca dalla routine, ritrova il tuo equilibrio… e lasciati sorprendere
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA ID
-ROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -214,13 +183,14 @@ APERTI DA LUNEDÌ A DOMENICA
 Una domenica speciale dedicata alle giovani coppie per scoprire il nostro ambiente dove
 relax, sensualità e complicità
 si incontrano in un’atmosfera trasgressiva e intrigante
-COPPIE GIOVANI IN OMAGGIO
+COPPIE GIOVANI IN OMAGGIO TUTTO IL GIORNO
 Coppie Under 45 OSPITI
 Lui + Lei = 70 OSPITI
 SUPER AUFGUSS DAY
 Durante la giornata i nostri Aufguss vi avvolgeranno dal calore, dai profumi e dalle emozioni
 per un’esperienza intensa e coinvolgente, tutta da vivere.
 Un mix perfetto tra benessere, sesso e nuove conoscenze.
+COPPIE OMAGGIO dalle 10 alle 15
 SAUNA E BAGNO TURCO
 VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
@@ -330,6 +300,36 @@ E quel brivido che nasce quando la tentazione è vicina e il desiderio prende il
 Complice il buio, ogni incontro può trasformarsi in un gioco di seduzione,
 ogni gesto in una provocazione, ogni fantasia in una possibilità.
 Al buio, la fantasia non ha bisogno di permesso per accendersi
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## IDROMASSAGGIO CALDO & FALÒ SOTTO LE STELLE
+
+- **Data:** giovedi 10 dicembre 2026
+- **Ora:** 14:00
+
+Una notte bollente… dove il desiderio non conosce coprifuoco
+Immaginate il tepore dell’idromassaggio sulla pelle, il crepitio del falò, un calice tra le dita e
+quell’atmosfera intrigante in cui basta uno sguardo per stuzzicare l’immaginazione
+e vivere incontri carichi di complicità
+Niente fretta, solo il gusto della trasgressione e il brivido dell’inaspettato
+Il fuoco è acceso… l’acqua è calda… e voi, siete pronti a lasciarvi tentare?
 COPPIE OMAGGIO con PARTECIPO su MorenaSex
 VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
