@@ -1,45 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 02/12/2026 03:47 (ora italiana)
+Ultimo aggiornamento: 03/12/2026 08:36 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## JÄGER BOMB PARTY – Ubriacati di Sesso e Pompini al Buio
-
-- **Data:** mercoledi 2 dicembre 2026
-- **Ora:** 14:00
-
-Bocche proibite
-Mani curiose
-Fantasie senza freni
-Lo shot scende
-La temperatura sale Le buone intenzioni finiscono prima della prima bottiglia
-Luci soffuse, tacchi che avanzano lentamente e sguardi che promettono guai.
-Nel privé si gioca al buio e o desideri prendono il comando.
-Stuzzicare, sedurre, provocare e lasciarsi sorprendere.
-Queste sono le uniche parole d’ordine per la serata.
-JÄGER BOMB a fiumi
-DESIDERI a luci rosse TENTAZIONI dietro ogni sguardo.
-Entra con le tue fantasie. Lascia fuori le tue inibizioni.
-Il resto… non si racconta. Si vive
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -348,6 +311,59 @@ PRIVÉ
 Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## MORENASEX OFFICIAL PARTY HAPPY BIRTHDAY ANTONELLA & PATTY
+
+- **Data:** sabato 12 dicembre 2026
+- **Ora:** 11:00
+
+Una notte dove l’eleganza incontra la trasgressione
+gli sguardi si accendono, i desideri si liberano
+e ogni dettaglio è pensato per sedurvi
+Privé roventi
+Tentazioni ovunque
+Voglia di osare fino all’alba
+MorenaSex apre le porte al piacere
+alla seduzione e alla voglia di vivere una notte senza regole
+HAPPY BIRTHDAY ANTONELLA & PATTY
+DUE COMPLEANNI, UNA TORTA, TANTI BRINDISI
+E MILLE FANTASIE DA ACCENDERE!
+Quando i compleanni sono due, le candeline raddoppiano,
+i brindisi si moltiplicano e la temperatura sale
+Antonella e Patty saranno le REGINE della serata, protagoniste di una notte tutta da
+assaporare tra calici alzati e tanta buona torta.
+Ma attenzione… con due festeggiate così,
+il desiderio di esprimere un desiderio potrebbe contagiare tutti!
+E chissà che, tra una fetta di torta e un brindisi,
+non arrivi qualche sorpresa particolarmente stuzzicante
+DRESS CODE OBBLIGATORIO
+LEI: elegante e provocante…
+trasparenze, spacchi audaci, lingerie, tacchi vertiginosi
+LUI: fascino deciso ed elegante… camicia aperta al punto giusto, completo scuro, stile impeccabile
+Lasciati andare…
+MorenaSex ti aspetta
+DALLE ORE 20:30
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
 APERTI DA LUNEDÌ A DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
