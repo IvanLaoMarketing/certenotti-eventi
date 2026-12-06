@@ -1,44 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 05/12/2026 21:35 (ora italiana)
+Ultimo aggiornamento: 06/12/2026 08:42 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## HAPPY B-DAY ALEX & ALICE SHARYBAND OFFICIAL
-
-- **Data:** sabato 5 dicembre 2026
-- **Ora:** 10:00
-
-È IL COMPLEANNO DI ALEX & ALICE!
-E vogliamo festeggiarlo insieme a VOI
-con una notte esplosiva, sensuale e intrigante
-dove il desiderio si intreccia con la musica, il divertimento
-e il piacere di lasciarsi andare alle emozioni
-MUSICA LIVE CON SHARYBAND OFFICIAL!
-Preparati a un irresistibile viaggio musicale tra hit intramontabili degli anni ’70, ’80 e ’90 !
-Dai grandi successi disco che fanno scatenare la pista, ai ritmi travolgenti degli anni ’80,
-fino alle canzoni iconiche degli anni ’90
-TORTA, BRINDISI E TANTE BOLLICINE PER TUTTI!
-Festeggia con noi e lasciati trascinare in un vortice di piacer e!
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -356,6 +320,37 @@ VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
 VASCA ID
 ROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## SENSUAL SPA
+
+- **Data:** martedi 15 dicembre 2026
+- **Ora:** 14:00
+
+Il tempo rallenta… e il benessere prende il sopravvento
+Un rituale esclusivo pensato per lasciarti andare,
+immergendoti in un’atmosfera calda, avvolgente e ricca di emozioni
+Lasciati accompagnare in un’esperienza intensa e fuori dall’ordinario, dove relax, f
+ascino e sensualità si incontrano per regalarti una pausa speciale dal mondo
+Ogni martedì, dedicati a te.
+Al tuo relax, alle tue sensazioni e a tutto ciò che desideri vivere.
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
