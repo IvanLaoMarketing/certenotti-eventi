@@ -1,42 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 06/12/2026 21:37 (ora italiana)
+Ultimo aggiornamento: 07/12/2026 09:24 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## GIORNATA COPPIE GIOVANI OMAGGIO SUPER SPA AUFGUSS DAY
-
-- **Data:** domenica 6 dicembre 2026
-- **Ora:** 10:00
-
-Una domenica speciale dedicata alle giovani coppie per scoprire il nostro ambiente dove
-relax, sensualità e complicità
-si incontrano in un’atmosfera trasgressiva e intrigante
-COPPIE GIOVANI IN OMAGGIO TUTTO IL GIORNO
-Coppie Under 45 OSPITI
-Lui + Lei = 70 OSPITI
-SUPER AUFGUSS DAY
-Durante la giornata i nostri Aufguss vi avvolgeranno dal calore, dai profumi e dalle emozioni
-per un’esperienza intensa e coinvolgente, tutta da vivere.
-Un mix perfetto tra benessere, sesso e nuove conoscenze.
-COPPIE OMAGGIO dalle 10 alle 15
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -347,6 +313,39 @@ Lasciati accompagnare in un’esperienza intensa e fuori dall’ordinario, dove 
 ascino e sensualità si incontrano per regalarti una pausa speciale dal mondo
 Ogni martedì, dedicati a te.
 Al tuo relax, alle tue sensazioni e a tutto ciò che desideri vivere.
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## UNA PER TUTTI..TUTTI PER UNA
+
+- **Data:** mercoledi 16 dicembre 2026
+- **Ora:** 14:00
+
+DESIDERIO
+FOLLIA
+ATTRAZIONE
+LADY JAYNE LA TENTAZIONE
+Un richiamo irresistibile, fatto di fascino, mistero e provocazione
+Qui il desiderio non conosce regole , gli sguardi diventano promesse e ogni attimo
+può trasformarsi in un’esperienza indimenticabile
+Avrai il coraggio di cedere?
+GANG BANG — DALLE ORE 18:00
 COPPIE OMAGGIO con PARTECIPO su MorenaSex
 VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
