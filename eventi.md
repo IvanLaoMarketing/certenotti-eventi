@@ -1,6 +1,6 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 08/12/2026 03:10 (ora italiana)
+Ultimo aggiornamento: 08/12/2026 19:39 (ora italiana)
 
 Prossimi eventi: 10
 
@@ -247,8 +247,7 @@ Stacca dalla routine, ritrova il tuo equilibrio… e lasciati sorprendere
 COPPIE OMAGGIO con PARTECIPO su MorenaSex
 VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
-VASCA ID
-ROMASSAGGIO CALDA
+VASCA ID ROMASSAGGIO CALDA
 PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
