@@ -1,45 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 07/12/2026 09:24 (ora italiana)
+Ultimo aggiornamento: 08/12/2026 03:10 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## SANTE & IMMACOLATE – CAPPELLE TUTTE BAGNATE
-
-- **Data:** lunedi 7 dicembre 2026
-- **Ora:** 14:00
-
-Questa volta il Paradiso può aspettare…
-perché all’inferno si preannuncia una notte di trasgressione
-senza sensi di colpa
-Una notte dove le apparenze ingannano,
-le regole si ribaltano e la trasgressione si veste di innocenza
-Lei nei panni di una suora, provocante e irresistibilmente peccaminosa
-Lui vestito da prete, pronto a dimenticare ogni predica
-e con qualche peccato da farsi perdonare
-Tra veli, colletti, croci e sguardi maliziosi…
-la tentazione è troppo forte per essere confessata
-Dress code:
-LEI: vestita da suora
-LUI: vestito da prete
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -346,6 +309,36 @@ Qui il desiderio non conosce regole , gli sguardi diventano promesse e ogni atti
 può trasformarsi in un’esperienza indimenticabile
 Avrai il coraggio di cedere?
 GANG BANG — DALLE ORE 18:00
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## IDROMASSAGGIO CALDO & FALÒ SOTTO LE STELLE
+
+- **Data:** giovedi 17 dicembre 2026
+- **Ora:** 14:00
+
+Una notte bollente… dove il desiderio non conosce coprifuoco
+Immaginate il tepore dell’idromassaggio sulla pelle, il crepitio del falò, un calice tra le dita e
+quell’atmosfera intrigante in cui basta uno sguardo per stuzzicare l’immaginazione
+e vivere incontri carichi di complicità
+Niente fretta, solo il gusto della trasgressione e il brivido dell’inaspettato
+Il fuoco è acceso… l’acqua è calda… e voi, siete pronti a lasciarvi tentare?
 COPPIE OMAGGIO con PARTECIPO su MorenaSex
 VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
