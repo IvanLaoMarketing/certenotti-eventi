@@ -1,49 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 08/12/2026 19:39 (ora italiana)
+Ultimo aggiornamento: 09/12/2026 12:33 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## IMMACOLATO AUFGUSS DAY – LA PURIFICAZIONE DEI PECCATORI
-
-- **Data:** martedi 8 dicembre 2026
-- **Ora:** 10:00
-
-Benvenuti all’ IMMACOLATO AUFGUSS DAY , il giorno in cui anche i peccatori più
-incalliti cercano la redenzione… rigorosamente a colpi di vapore
-Dopo aver peccato tutta la notte, ci si ritrova tra sauna, aufguss e idromassaggio,
-pronti a espiare ogni colpa… o magari a commetterne qualcun’altra
-Il sudore laverà via i peccati
-Il calore scioglierà ogni inibizione
-Tra una gettata di vapore e l’altra chi riuscirà a mantenere un’aria da santarellino
-Ma siamo davvero sicuri che tutti vogliano farsi perdonare
-Oppure qualcuno è già pronto a ricominciare a peccare
-Saune bollenti, rituali avvolgenti, corpi accarezzati dal calore,
-vapori profumati e relax che scioglie ogni tensione.
-Lasciatevi avvolgere dal vapore
-Bruciate i sensi di colpa
-E quando il calore avrà fatto il suo dovere, tra idromassaggio, buffet e brindisi,
-sarà il momento di godersi una giornata di puro piacere
-Una notte per peccare, un giorno per purificarsi…
-e una vita intera per non smettere di tentare
-AMEN… E CHE IL VAPORE SIA CON VOI
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -346,6 +305,46 @@ PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## FREEDOM NIGHT PARTY HOT CHRISTMAS PARTY
+
+- **Data:** venerdi 18 dicembre 2026
+- **Ora:** 14:00
+
+UNA NOTTE PER POCHI. E SOLO PER GLI INVITATI.
+ACCESSO ESCLUSIVAMENTE SU INVITO NON È UNA SERATA APERTA AL PUBBLICO. NON SI ENTRA SENZA INVITO.
+Una notte riservata a chi è stato personalmente invitato
+a vivere un’atmosfera più audace, libera e trasgressiva.
+PORTE CHIUSE. DESIDERI APERTI.
+Niente ingressi casuali, niente curiosi:
+solo invitati, complicità e voglia di osare.
+Party dalle 20:30
+Privé fino alle 04:00
+HAI L’INVITO⁉
+Allora sai dove devi andare
+Non ce l’hai? Questa notte non è per te
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+CHRISTMAS PARTY – DRESS CODE OBBLIGATORIO
+Tutti vestiti da Babbo Natale
+Cappellini rossi, outfit super sexy, barba finta e tanta voglia di far salire la temperatura
+DOPO LE ORE 21:00 COPPIE 10€
+IDROMASSAGGIO CALDO & SPA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
 PRIVÉ
 ~~~~
 Info costi
