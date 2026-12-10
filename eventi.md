@@ -1,40 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 09/12/2026 12:33 (ora italiana)
+Ultimo aggiornamento: 10/12/2026 04:13 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## DARK PARTY POMPINI AL BUIO
-
-- **Data:** mercoledi 9 dicembre 2026
-- **Ora:** 14:00
-
-PROVOCA
-SEDUCI
-TENTA
-Uno sguardo che sfida. Una presenza che stuzzica la fantasia.
-E quel brivido che nasce quando la tentazione è vicina e il desiderio prende il sopravvento
-Complice il buio, ogni incontro può trasformarsi in un gioco di seduzione,
-ogni gesto in una provocazione, ogni fantasia in una possibilità.
-Al buio, la fantasia non ha bisogno di permesso per accendersi
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -350,6 +318,47 @@ PRIVÉ
 Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## CENA SOCIALE DI NATALE HAPPY BIRTHDAY LADY JAYNE
+
+- **Data:** sabato 19 dicembre 2026
+- **Ora:** 11:00
+
+Una notte speciale, piccante e irresistibilmente sensuale… tutta da vivere
+Il Natale al Certenotti si accende di passione, complicità e seduzione
+Preparati a una serata esclusiva, dove l’atmosfera si farà intrigante,
+gli sguardi parleranno più delle parole e ogni sorriso potrà nascondere una tentazione
+Cena sociale di Natale aperta a tutti i soci!
+Eleganza, trasgressione e sensualità si incontrano in una notte dedicata al piacere di stare
+insieme, alla voglia di convivialità e alla magia delle feste,
+con quel pizzico di pepe che rende il nostro club privé unico e speciale
+E ATTENZIONE… TANTISSIMI REGALI IN PALIO
+Una serata ricca di sorprese, divertimento, emozioni e momenti tutti da ricordare!
+Lasciati conquistare dall’atmosfera.
+Festeggia con noi un Natale fuori dagli schemi
+Carissimi Soci, vi aspettiamo numerosi per brindare insieme divertirci
+e rendere questa cena di Natale davvero indimenticabile!
+Happy Birthday, Lady Jayne
+Torta per tutti e brindisi bollenti…
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
 APERTI DA LUNEDÌ A DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
