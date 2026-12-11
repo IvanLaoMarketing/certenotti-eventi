@@ -1,38 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 10/12/2026 23:55 (ora italiana)
+Ultimo aggiornamento: 11/12/2026 16:15 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## IDROMASSAGGIO CALDO & FALÒ SOTTO LE STELLE
-
-- **Data:** giovedi 10 dicembre 2026
-- **Ora:** 14:00
-
-Una notte bollente… dove il desiderio non conosce coprifuoco
-Immaginate il tepore dell’idromassaggio sulla pelle, il crepitio del falò, un calice tra le dita e
-quell’atmosfera intrigante in cui basta uno sguardo per stuzzicare l’immaginazione
-e vivere incontri carichi di complicità
-Niente fretta, solo il gusto della trasgressione e il brivido dell’inaspettato
-Il fuoco è acceso… l’acqua è calda… e voi, siete pronti a lasciarvi tentare?
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -359,6 +329,43 @@ Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
 Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## CHRISTMAS AUFGUSS DAY
+
+- **Data:** domenica 20 dicembre 2026
+- **Ora:** 10:00
+
+Il Natale si accende in sauna
+Preparati a vivere la magia del Natale
+attraverso un’esperienza di benessere unica e coinvolgente
+Il nostro Christmas Aufguss Day trasforma il calore della sauna in un’atmosfera natalizia speciale,
+dove profumi avvolgenti, musiche a tema, giochi di vapore ed emozioni
+si fondono per regalarti momenti di puro relax e piacere
+Atmosfera natalizia con musiche, fragranze e rituali ispirati alla magia delle feste.
+Aufguss emozionali con essenze profumate, movimenti scenografici e rituali
+studiati per coinvolgere i sensi.
+Un tocco di magia per rendere ogni gettata un’esperienza speciale,
+tra calore, convivialità e spirito natalizio.
+Luci, musica, vapore e tentazioni:
+il mix perfetto per vivere il Natale in modo originale, elegante e un po’ birichino
+COPPIE OMAGGIO dalle 10 alle 15
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
 APERTI DA LUNEDÌ A DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
