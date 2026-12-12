@@ -1,44 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 11/12/2026 16:15 (ora italiana)
+Ultimo aggiornamento: 12/12/2026 10:40 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## PAELLA PARTY & BISEX PARTY
-
-- **Data:** venerdi 11 dicembre 2026
-- **Ora:** 14:00
-
-GUSTOSA
-TRASGRESSIVA
-EROTICA
-SI PARTE CON IL GUSTO… E SI CONTINUA CON LA PASSIONE!
-Preparati a deliziare il palato con il nostro imperdibile PAELLA PARTY:
-PAELLA GRATIS PER TUTTI
-Un’esplosione di sapori e convivialità per aprire le danze alla BISEX PARTY
-Una serata di seduzione e desideri senza confini
-dove i tabù lasciano spazio alla passione e ogni incontro può trasformarsi in un’emozione
-tutta da vivere, nel segno della libertà e del piacere condiviso
-GUSTO, PASSIONE E TRASGRESSIONE: IL PIACERE NON FINISCE MAI!
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -358,6 +322,38 @@ SAUNA E BAGNO TURCO
 VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## DAY SPA
+
+- **Data:** lunedi 21 dicembre 2026
+- **Ora:** 14:00
+
+Fuori fa freddo, ma dentro ti aspetta tutto il calore che desideri
+Concediti una pausa dalla routine e immergiti in un’oasi di relax,
+tra acqua calda, benessere e un’atmosfera avvolgente
+perfetta per lasciarsi coccolare
+E se hai voglia di rendere la tua esperienza ancora più intrigante il nostro privé è pronto ad
+accoglierti per vivere momenti speciali, tra intimità, complicità e un pizzico di trasgressione
+Quest’inverno, regalati il piacere di staccare da tutto,
+riscaldare i sensi e vivere emozioni piccanti
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA ID ROMASSAGGIO CALDA
+PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
