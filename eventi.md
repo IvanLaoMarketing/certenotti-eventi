@@ -1,61 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 12/12/2026 10:40 (ora italiana)
+Ultimo aggiornamento: 13/12/2026 05:33 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## MORENASEX OFFICIAL PARTY HAPPY BIRTHDAY ANTONELLA & PATTY
-
-- **Data:** sabato 12 dicembre 2026
-- **Ora:** 11:00
-
-Una notte dove l’eleganza incontra la trasgressione
-gli sguardi si accendono, i desideri si liberano
-e ogni dettaglio è pensato per sedurvi
-Privé roventi
-Tentazioni ovunque
-Voglia di osare fino all’alba
-MorenaSex apre le porte al piacere
-alla seduzione e alla voglia di vivere una notte senza regole
-HAPPY BIRTHDAY ANTONELLA & PATTY
-DUE COMPLEANNI, UNA TORTA, TANTI BRINDISI
-E MILLE FANTASIE DA ACCENDERE!
-Quando i compleanni sono due, le candeline raddoppiano,
-i brindisi si moltiplicano e la temperatura sale
-Antonella e Patty saranno le REGINE della serata, protagoniste di una notte tutta da
-assaporare tra calici alzati e tanta buona torta.
-Ma attenzione… con due festeggiate così,
-il desiderio di esprimere un desiderio potrebbe contagiare tutti!
-E chissà che, tra una fetta di torta e un brindisi,
-non arrivi qualche sorpresa particolarmente stuzzicante
-DRESS CODE OBBLIGATORIO
-LEI: elegante e provocante…
-trasparenze, spacchi audaci, lingerie, tacchi vertiginosi
-LUI: fascino deciso ed elegante… camicia aperta al punto giusto, completo scuro, stile impeccabile
-Lasciati andare…
-MorenaSex ti aspetta
-DALLE ORE 20:30
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -353,6 +300,37 @@ COPPIE OMAGGIO con PARTECIPO su MorenaSex
 VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
 VASCA ID ROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## SENSUAL SPA
+
+- **Data:** martedi 22 dicembre 2026
+- **Ora:** 14:00
+
+Il tempo rallenta… e il benessere prende il sopravvento
+Un rituale esclusivo pensato per lasciarti andare,
+immergendoti in un’atmosfera calda, avvolgente e ricca di emozioni
+Lasciati accompagnare in un’esperienza intensa e fuori dall’ordinario, dove relax, f
+ascino e sensualità si incontrano per regalarti una pausa speciale dal mondo
+Ogni martedì, dedicati a te.
+Al tuo relax, alle tue sensazioni e a tutto ciò che desideri vivere.
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
