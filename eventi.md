@@ -1,43 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 13/12/2026 22:47 (ora italiana)
+Ultimo aggiornamento: 14/12/2026 15:18 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## PRANZO DI NATALE… A LUCI ROSSE
-
-- **Data:** domenica 13 dicembre 2026
-- **Ora:** 10:00
-
-DJ IBIZA BOMBETTE PUGLIESI GRIGLIA ROVENTE
-Un pranzo natalizio decisamente bollente ,
-dove le fantasie si fanno birichine e la trasgressione diventa la vera protagonista
-dove il profumo irresistibile delle bombette pugliesi e della griglia rovente accende i sensi,
-mentre le sonorità esplosive del nostro DJ Ibiza
-trasformano l’atmosfera in un vortice di ritmo, seduzione e pura follia
-Tra complicità, seduzione e provocazioni piccanti
-ogni incontro può trasformarsi in una sorpresa
-e ogni brindisi può essere l’inizio di una tentazione
-Lascia fuori dalla porta la timidezza, indossa il tuo lato più trasgressivo e preparati a un Natale
-con tante sorprese…dentro al privé
-COPPIE OMAGGIO dalle 10 alle 15
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -327,6 +292,40 @@ Lasciati accompagnare in un’esperienza intensa e fuori dall’ordinario, dove 
 ascino e sensualità si incontrano per regalarti una pausa speciale dal mondo
 Ogni martedì, dedicati a te.
 Al tuo relax, alle tue sensazioni e a tutto ciò che desideri vivere.
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## A NATALE PUOI…
+
+- **Data:** mercoledi 23 dicembre 2026
+- **Ora:** 14:00
+
+Tra luci scintillanti, desideri birichini e tentazioni da scartare
+quest’anno sotto l’albero non troverete solo regali
+Il nostro Natale è piccante, malizioso e poco innocente…
+perché tra sguardi complici, giochi proibiti e fantasie da realizzare
+il vero regalo potrebbe essere proprio quello che succede dentro il privé
+Il desiderio è nell’aria, la trasgressione è alta
+e la passione… è uno degli ingredienti principali
+VI ASPETTIAMO IN TANTI!
+Venite a brindare con noi perché a Natale…
+essere stati cattivi non è mai stato così eccitante
 COPPIE OMAGGIO con PARTECIPO su MorenaSex
 VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
