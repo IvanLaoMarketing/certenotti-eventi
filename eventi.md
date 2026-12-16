@@ -1,6 +1,6 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 16/12/2026 09:38 (ora italiana)
+Ultimo aggiornamento: 16/12/2026 22:08 (ora italiana)
 
 Prossimi eventi: 10
 
@@ -27,7 +27,7 @@ VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
+CENA OMAGGIO solo per chi arriva entro le ore 18.00
 PRIVÉ
 ~~~~
 Info costi
