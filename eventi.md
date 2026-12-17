@@ -1,41 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 16/12/2026 22:08 (ora italiana)
+Ultimo aggiornamento: 17/12/2026 06:59 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## UNA PER TUTTI..TUTTI PER UNA
-
-- **Data:** mercoledi 16 dicembre 2026
-- **Ora:** 14:00
-
-DESIDERIO
-FOLLIA
-ATTRAZIONE
-LADY JAYNE LA TENTAZIONE
-Un richiamo irresistibile, fatto di fascino, mistero e provocazione
-Qui il desiderio non conosce regole , gli sguardi diventano promesse e ogni attimo
-può trasformarsi in un’esperienza indimenticabile
-Avrai il coraggio di cedere?
-GANG BANG — DALLE ORE 18:00
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA OMAGGIO solo per chi arriva entro le ore 18.00
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -347,6 +314,38 @@ SAUNA E BAGNO TURCO
 VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## DAY SPA
+
+- **Data:** lunedi 28 dicembre 2026
+- **Ora:** 14:00
+
+Fuori fa freddo, ma dentro ti aspetta tutto il calore che desideri
+Concediti una pausa dalla routine e immergiti in un’oasi di relax,
+tra acqua calda, benessere e un’atmosfera avvolgente
+perfetta per lasciarsi coccolare
+E se hai voglia di rendere la tua esperienza ancora più intrigante il nostro privé è pronto ad
+accoglierti per vivere momenti speciali, tra intimità, complicità e un pizzico di trasgressione
+Quest’inverno, regalati il piacere di staccare da tutto,
+riscaldare i sensi e vivere emozioni piccanti
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA ID ROMASSAGGIO CALDA
+PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
