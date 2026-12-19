@@ -1,48 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 18/12/2026 23:05 (ora italiana)
+Ultimo aggiornamento: 19/12/2026 13:21 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## FREEDOM NIGHT PARTY HOT CHRISTMAS PARTY
-
-- **Data:** venerdi 18 dicembre 2026
-- **Ora:** 14:00
-
-UNA NOTTE PER POCHI. E SOLO PER GLI INVITATI.
-ACCESSO ESCLUSIVAMENTE SU INVITO NON È UNA SERATA APERTA AL PUBBLICO. NON SI ENTRA SENZA INVITO.
-Una notte riservata a chi è stato personalmente invitato
-a vivere un’atmosfera più audace, libera e trasgressiva.
-PORTE CHIUSE. DESIDERI APERTI.
-Niente ingressi casuali, niente curiosi:
-solo invitati, complicità e voglia di osare.
-Party dalle 20:30
-Privé fino alle 04:00
-HAI L’INVITO⁉
-Allora sai dove devi andare
-Non ce l’hai? Questa notte non è per te
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-CHRISTMAS PARTY – DRESS CODE OBBLIGATORIO
-Tutti vestiti da Babbo Natale
-Cappellini rossi, outfit super sexy, barba finta e tanta voglia di far salire la temperatura
-DOPO LE ORE 21:00 COPPIE 10€
-IDROMASSAGGIO CALDO & SPA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -342,6 +302,42 @@ Lasciati accompagnare in un’esperienza intensa e fuori dall’ordinario, dove 
 ascino e sensualità si incontrano per regalarti una pausa speciale dal mondo
 Ogni martedì, dedicati a te.
 Al tuo relax, alle tue sensazioni e a tutto ciò che desideri vivere.
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## ULTIME BOTTARELLE DELL’ANNO
+
+- **Data:** mercoledi 30 dicembre 2026
+- **Ora:** 14:00
+
+POKER TRASGRESSIVO • ORGE • GLORY HOLE • GANG BANG • POMPINI AL BUIO
+Una notte senza freni, dove la trasgressione è la vera protagonista
+Sarà una serata ad alto tasso di provocazione, tra poker piccante
+atmosfere proibite e giochi di seduzione che stuzzicano la fantasia
+Qui le carte si mischiano le maschere cadono
+e ogni bluff può nascondere una sorpresa
+Complicità, malizia e gioco
+per chi ama uscire dagli schemi e vivere la notte con audacia
+L’ultima occasione dell’anno per lasciarsi tentare,
+rompere la routine e brindare a un finale decisamente bollente
+Il tavolo è caldo
+Sei pronto a giocare la tua ultima mano?
 COPPIE OMAGGIO con PARTECIPO su MorenaSex
 VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
 SAUNA E BAGNO TURCO
