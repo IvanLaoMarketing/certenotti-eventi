@@ -1,49 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 19/12/2026 22:25 (ora italiana)
+Ultimo aggiornamento: 20/12/2026 06:11 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## CENA SOCIALE DI NATALE HAPPY BIRTHDAY LADY JAYNE
-
-- **Data:** sabato 19 dicembre 2026
-- **Ora:** 11:00
-
-Una notte speciale, piccante e irresistibilmente sensuale… tutta da vivere
-Il Natale al Certenotti si accende di passione, complicità e seduzione
-Preparati a una serata esclusiva, dove l’atmosfera si farà intrigante,
-gli sguardi parleranno più delle parole e ogni sorriso potrà nascondere una tentazione
-Cena sociale di Natale aperta a tutti i soci!
-Eleganza, trasgressione e sensualità si incontrano in una notte dedicata al piacere di stare
-insieme, alla voglia di convivialità e alla magia delle feste,
-con quel pizzico di pepe che rende il nostro club privé unico e speciale
-E ATTENZIONE… TANTISSIMI REGALI IN PALIO
-Una serata ricca di sorprese, divertimento, emozioni e momenti tutti da ricordare!
-Lasciati conquistare dall’atmosfera.
-Festeggia con noi un Natale fuori dagli schemi
-Carissimi Soci, vi aspettiamo numerosi per brindare insieme divertirci
-e rendere questa cena di Natale davvero indimenticabile!
-Happy Birthday, Lady Jayne
-Torta per tutti e brindisi bollenti…
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -346,6 +305,70 @@ PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## CRAZY CAPODANNO – LA NOTTE IN CUI TUTTO PUÒ SUCCEDERE
+
+- **Data:** giovedi 31 dicembre 2026
+- **Ora:** 14:00
+
+C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
+E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
+Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
+fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
+alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
+PREPARATEVI A UN CRAZY CAPODANNO!
+Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
+e atmosfere che accendono la fantasia.
+Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
+quella voglia irresistibile di lasciarsi sorprendere…
+IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
+ORE 14:00 – SPA, RELAX & COCCOLE
+Si parte con il piacere di staccare la spina!
+Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
+nell’atmosfera e risvegliare tutti i sensi
+DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
+Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
+Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
+ORE 21:00 – GRAN CENONE DI CAPODANNO
+Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
+per prepararsi al momento più atteso…
+MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
+Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
+inaugurare con il sorriso, la voglia di osare e tanta energia!
+DOPO LA MEZZANOTTE… NO LIMITS!
+La festa continua! Musica, seduzione, complicità, tentazioni
+e divertimento fino allo sfinimento
+DALLE ORE 00:30 INGRESSO RIDOTTO
+COPPIA 50€
+SINGOLO 130€
+ORE 5:00 – DOLCE RISVEGLIO
+Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
+prima di salutare insieme l’alba del nuovo anno
+DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
+LUI – GENTLEMAN DI CLASSE
+Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
+LEI – FEMMINILITÀ SENZA FRENI
+Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
+CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
+DALLE ORE 19:00
+OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA CHIUSA
+CENONE SERVITO
+DISCO
 PRIVÉ
 ~~~~
 Info costi
