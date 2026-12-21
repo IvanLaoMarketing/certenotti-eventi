@@ -1,45 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 20/12/2026 13:28 (ora italiana)
+Ultimo aggiornamento: 21/12/2026 06:48 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## CHRISTMAS AUFGUSS DAY
-
-- **Data:** domenica 20 dicembre 2026
-- **Ora:** 10:00
-
-Il Natale si accende in sauna
-Preparati a vivere la magia del Natale
-attraverso un’esperienza di benessere unica e coinvolgente
-Il nostro Christmas Aufguss Day trasforma il calore della sauna in un’atmosfera natalizia speciale,
-dove profumi avvolgenti, musiche a tema, giochi di vapore ed emozioni
-si fondono per regalarti momenti di puro relax e piacere
-Atmosfera natalizia con musiche, fragranze e rituali ispirati alla magia delle feste.
-Aufguss emozionali con essenze profumate, movimenti scenografici e rituali
-studiati per coinvolgere i sensi.
-Un tocco di magia per rendere ogni gettata un’esperienza speciale,
-tra calore, convivialità e spirito natalizio.
-Luci, musica, vapore e tentazioni:
-il mix perfetto per vivere il Natale in modo originale, elegante e un po’ birichino
-COPPIE OMAGGIO dalle 10 alle 15
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -375,6 +338,43 @@ Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
 APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## COOL… ANZI, CUL! IL 1° PARTY DELL’ANNO CHE SCALDA I SENSI
+
+- **Data:** venerdi 1 gennaio 2027
+- **Ora:** 10:00
+
+Due momenti, una sola notte… e tanta voglia di osare
+Il nuovo anno si inaugura con un evento speciale, provocante ed erotico
+Un viaggio in due momenti, tra calore, sensualità, complicità e trasgressione!
+Perché il 1° gennaio saremo COOL … ma soprattutto CUL
+AUFGUSS DAY
+Si comincia con il benessere, il calore delle saune, vapori profumati, essenze
+avvolgenti e rituali Aufguss per riscaldare corpo e sensi.
+Ci rilassiamo, ci scaldiamo e ci prepariamo… perché il bello deve ancora arrivare
+1° CUL PARTY
+Dopo esserci scaldati per bene, arriva il momento di cambiare atmosfera!
+Luci, musica, sensualità, malizia e tanta voglia di trasgredire.
+Un party piccante, ironico e provocante, dove il gioco delle parole diventa il gioco della
+serata e il divertimento non conosce imbarazzi!
+COOL di giorno, CUL per il resto della serata!
+IDROMASSAGGIO CALDO & SPA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
