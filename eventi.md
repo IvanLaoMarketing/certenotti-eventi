@@ -1,40 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 21/12/2026 06:48 (ora italiana)
+Ultimo aggiornamento: 22/12/2026 01:42 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## DAY SPA
-
-- **Data:** lunedi 21 dicembre 2026
-- **Ora:** 14:00
-
-Fuori fa freddo, ma dentro ti aspetta tutto il calore che desideri
-Concediti una pausa dalla routine e immergiti in un’oasi di relax,
-tra acqua calda, benessere e un’atmosfera avvolgente
-perfetta per lasciarsi coccolare
-E se hai voglia di rendere la tua esperienza ancora più intrigante il nostro privé è pronto ad
-accoglierti per vivere momenti speciali, tra intimità, complicità e un pizzico di trasgressione
-Quest’inverno, regalati il piacere di staccare da tutto,
-riscaldare i sensi e vivere emozioni piccanti
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA ID ROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -100,6 +68,24 @@ Visita www.certenotti.eu nella sezione QUOTE
 APERTI DA LUNEDÌ A DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## BUONE FESTE DA TUTTO LO STAFF
+
+- **Data:** giovedi 24 dicembre 2026
+- **Ora:** 14:00
+
+Tutto lo staff del CERTE NOTTI
+desidera augurare a voi e alle vostre famiglie un Natale pieno di gioia, serenità,
+passione e momenti speciali e… tanta sana trasgressione
+Grazie per aver condiviso con noi un altro anno, per la fiducia, l’affetto e per essere
+parte della nostra grande famiglia.
+Che queste feste siano all’insegna del divertimento
+della libertà di essere se stessi e di qualche piacevole trasgressione in più
+Vi auguriamo un Natale speciale e un nuovo anno tutto da vivere,
+senza rinunciare mai al piacere di osare
+Con affetto, TUTTO LO STAFF DEL CERTE NOTTI
 
 ---
 
@@ -311,6 +297,11 @@ inaugurare con il sorriso, la voglia di osare e tanta energia!
 DOPO LA MEZZANOTTE… NO LIMITS!
 La festa continua! Musica, seduzione, complicità, tentazioni
 e divertimento fino allo sfinimento
+DALLE ORE 14:00 INGRESSO + CENONE
+COPPIA 130€
+SINGOLO 180€
+SINGOLA 50€
+TRAV/TRANS 100€
 DALLE ORE 00:30 INGRESSO RIDOTTO
 COPPIA 50€
 SINGOLO 130€
@@ -343,38 +334,67 @@ APERTI DA LUNEDÌ A DOMENICA
 
 ---
 
-## COOL… ANZI, CUL! IL 1° PARTY DELL’ANNO CHE SCALDA I SENSI
+## CRAZY CAPODANNO – COPPIA INGRESSO+CENONE
 
-- **Data:** venerdi 1 gennaio 2027
-- **Ora:** 10:00
+- **Data:** giovedi 31 dicembre 2026
+- **Ora:** 14:00
 
-Due momenti, una sola notte… e tanta voglia di osare
-Il nuovo anno si inaugura con un evento speciale, provocante ed erotico
-Un viaggio in due momenti, tra calore, sensualità, complicità e trasgressione!
-Perché il 1° gennaio saremo COOL … ma soprattutto CUL
-AUFGUSS DAY
-Si comincia con il benessere, il calore delle saune, vapori profumati, essenze
-avvolgenti e rituali Aufguss per riscaldare corpo e sensi.
-Ci rilassiamo, ci scaldiamo e ci prepariamo… perché il bello deve ancora arrivare
-1° CUL PARTY
-Dopo esserci scaldati per bene, arriva il momento di cambiare atmosfera!
-Luci, musica, sensualità, malizia e tanta voglia di trasgredire.
-Un party piccante, ironico e provocante, dove il gioco delle parole diventa il gioco della
-serata e il divertimento non conosce imbarazzi!
-COOL di giorno, CUL per il resto della serata!
-IDROMASSAGGIO CALDO & SPA
+C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
+E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
+Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
+fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
+alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
+PREPARATEVI A UN CRAZY CAPODANNO!
+Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
+e atmosfere che accendono la fantasia.
+Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
+quella voglia irresistibile di lasciarsi sorprendere…
+IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
+ORE 14:00 – SPA, RELAX & COCCOLE
+Si parte con il piacere di staccare la spina!
+Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
+nell’atmosfera e risvegliare tutti i sensi
+DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
+Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
+Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
+ORE 21:00 – GRAN CENONE DI CAPODANNO
+Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
+per prepararsi al momento più atteso…
+MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
+Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
+inaugurare con il sorriso, la voglia di osare e tanta energia!
+DOPO LA MEZZANOTTE… NO LIMITS!
+La festa continua! Musica, seduzione, complicità, tentazioni
+e divertimento fino allo sfinimento
+DALLE ORE 14:00 INGRESSO + CENONE
+COPPIA 130€
+DALLE ORE 00:30 INGRESSO RIDOTTO
+COPPIA 50€
+ORE 5:00 – DOLCE RISVEGLIO
+Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
+prima di salutare insieme l’alba del nuovo anno
+DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
+LUI – GENTLEMAN DI CLASSE
+Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
+LEI – FEMMINILITÀ SENZA FRENI
+Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
+CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
+DALLE ORE 19:00
+OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
+PRENOTA ORA IL TUO CAPODANNO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
-PRANZO A BUFFET
 APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
+DOPO ORE 20:00 SPA CHIUSA
+CENONE SERVITO
 DISCO
 PRIVÉ
 ~~~~
 Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
-APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+APERTI DA LUNEDÌ A DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
