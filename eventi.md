@@ -1,42 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 23/12/2026 14:56 (ora italiana)
+Ultimo aggiornamento: 24/12/2026 07:15 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## A NATALE PUOI…
-
-- **Data:** mercoledi 23 dicembre 2026
-- **Ora:** 14:00
-
-Tra luci scintillanti, desideri birichini e tentazioni da scartare
-quest’anno sotto l’albero non troverete solo regali
-Il nostro Natale è piccante, malizioso e poco innocente…
-perché tra sguardi complici, giochi proibiti e fantasie da realizzare
-il vero regalo potrebbe essere proprio quello che succede dentro il privé
-Il desiderio è nell’aria, la trasgressione è alta
-e la passione… è uno degli ingredienti principali
-VI ASPETTIAMO IN TANTI!
-Venite a brindare con noi perché a Natale…
-essere stati cattivi non è mai stato così eccitante
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA OMAGGIO per chi arriva entro le ore 18:00
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -405,6 +371,72 @@ DALLE ORE 14:00 INGRESSO + CENONE
 SINGOLO 180€
 DALLE ORE 00:30 INGRESSO RIDOTTO
 SINGOLO 130€
+ORE 5:00 – DOLCE RISVEGLIO
+Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
+prima di salutare insieme l’alba del nuovo anno
+DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
+LUI – GENTLEMAN DI CLASSE
+Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
+LEI – FEMMINILITÀ SENZA FRENI
+Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
+CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
+DALLE ORE 19:00
+OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
+PRENOTA ORA IL TUO CAPODANNO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA CHIUSA
+CENONE SERVITO
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## CRAZY CAPODANNO – SINGOLA INGRESSO+CENONE
+
+- **Data:** giovedi 31 dicembre 2026
+- **Ora:** 14:00
+
+C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
+E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
+Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
+fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
+alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
+PREPARATEVI A UN CRAZY CAPODANNO!
+Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
+e atmosfere che accendono la fantasia.
+Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
+quella voglia irresistibile di lasciarsi sorprendere…
+IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
+ORE 14:00 – SPA, RELAX & COCCOLE
+Si parte con il piacere di staccare la spina!
+Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
+nell’atmosfera e risvegliare tutti i sensi
+DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
+Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
+Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
+ORE 21:00 – GRAN CENONE DI CAPODANNO
+Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
+per prepararsi al momento più atteso…
+MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
+Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
+inaugurare con il sorriso, la voglia di osare e tanta energia!
+DOPO LA MEZZANOTTE… NO LIMITS!
+La festa continua! Musica, seduzione, complicità, tentazioni
+e divertimento fino allo sfinimento
+DALLE ORE 14:00 INGRESSO + CENONE
+SINGOLA 50€
+DALLE ORE 00:30 INGRESSO RIDOTTO
+SINGOLA 20€
 ORE 5:00 – DOLCE RISVEGLIO
 Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
 prima di salutare insieme l’alba del nuovo anno
