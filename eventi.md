@@ -1,26 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 24/12/2026 15:04 (ora italiana)
+Ultimo aggiornamento: 25/12/2026 00:00 (ora italiana)
 
-Prossimi eventi: 10
-
----
-
-## BUONE FESTE DA TUTTO LO STAFF
-
-- **Data:** giovedi 24 dicembre 2026
-- **Ora:** 14:00
-
-Tutto lo staff del CERTE NOTTI
-desidera augurare a voi e alle vostre famiglie un Natale pieno di gioia, serenità,
-passione e momenti speciali e… tanta sana trasgressione
-Grazie per aver condiviso con noi un altro anno, per la fiducia, l’affetto e per essere
-parte della nostra grande famiglia.
-Che queste feste siano all’insegna del divertimento
-della libertà di essere se stessi e di qualche piacevole trasgressione in più
-Vi auguriamo un Natale speciale e un nuovo anno tutto da vivere,
-senza rinunciare mai al piacere di osare
-Con affetto, TUTTO LO STAFF DEL CERTE NOTTI
+Prossimi eventi: 9
 
 ---
 
