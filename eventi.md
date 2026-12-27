@@ -1,47 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 26/12/2026 22:56 (ora italiana)
+Ultimo aggiornamento: 27/12/2026 06:53 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## LOLLIPOP PARTY dalle ore 16:00
-
-- **Data:** sabato 26 dicembre 2026
-- **Ora:** 16:00
-
-VOGLIE INCONFESSABILI
-BACI RUBATI, PENSIERI PROIBITI
-PRIVÉ… DOVE LA NOTTE SI FA BOLLENTE
-⏰ APERTURA STRAORDINARIA DALLE ORE 16:00!
-Perché certe tentazioni non possono aspettare il calar del sole
-Al Lollipop la dolcezza è solo una scusa!
-Tra luci soffuse, sguardi birichini e sorrisi che promettono piacere,
-la fantasia prende il sopravvento e la seduzione accende ogni desiderio
-Ingresso gratuito per le coppie
-che mettono “PARTECIPO” su A69
-DALLE ORE 20:30
-HAPPY BIRTHDAY DONATELLA!
-Festeggiamenti
-Torta e Brindisi per un compleanno esplosivo
-APERTURA ORE 16:00
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -510,6 +471,43 @@ Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
 APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## COOL… ANZI, CUL! IL 1° PARTY DELL’ANNO CHE SCALDA I SENSI
+
+- **Data:** venerdi 1 gennaio 2027
+- **Ora:** 10:00
+
+Due momenti, una sola notte… e tanta voglia di osare
+Il nuovo anno si inaugura con un evento speciale, provocante ed erotico
+Un viaggio in due momenti, tra calore, sensualità, complicità e trasgressione!
+Perché il 1° gennaio saremo COOL … ma soprattutto CUL
+AUFGUSS DAY
+Si comincia con il benessere, il calore delle saune, vapori profumati, essenze
+avvolgenti e rituali Aufguss per riscaldare corpo e sensi.
+Ci rilassiamo, ci scaldiamo e ci prepariamo… perché il bello deve ancora arrivare
+1° CUL PARTY
+Dopo esserci scaldati per bene, arriva il momento di cambiare atmosfera!
+Luci, musica, sensualità, malizia e tanta voglia di trasgredire.
+Un party piccante, ironico e provocante, dove il gioco delle parole diventa il gioco della
+serata e il divertimento non conosce imbarazzi!
+COOL di giorno, CUL per il resto della serata!
+IDROMASSAGGIO CALDO & SPA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
