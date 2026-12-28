@@ -1,46 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 27/12/2026 23:22 (ora italiana)
+Ultimo aggiornamento: 28/12/2026 07:48 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## WELLNESS DAY – EROTIC CHOCOLATE SCRUB
-
-- **Data:** domenica 27 dicembre 2026
-- **Ora:** 10:00
-
-Un’esperienza unica in Italia, dove il benessere incontra la trasgressione…
-Preparati a vivere una giornata in cui il relax della SPA
-si fonde con il fascino della seduzione e il piacere di lasciarsi andare.
-Il rituale del cioccolato
-Lasciati avvolgere dalle note intense del cacao, protagonista di un esclusivo scrub al cioccolato: un
-rituale sensoriale che accarezza la pelle, risveglia i sensi
-e trasforma il benessere in un’esperienza avvolgente e intrigante.
-SPA, atmosfere intime e complicità
-Tra vapori caldi, acqua, luci soffuse e atmosfere suggestive, la SPA diventa il palcoscenico di una
-giornata all’insegna della libertà, della sensualità e della trasgressione.
-Un invito a riscoprire il piacere dei sensi, lasciandosi alle spalle la routine.
-È un’esperienza dedicata a chi ama osare, giocare con la seduzione
-e scoprire nuove emozioni in un contesto esclusivo, intrigante e senza pregiudizi.
-Wellness, cioccolato e trasgressione: il piacere di vivere fuori dagli schemi!
-COPPIE OMAGGIO dalle 10 alle 15
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -496,6 +458,38 @@ Un party piccante, ironico e provocante, dove il gioco delle parole diventa il g
 serata e il divertimento non conosce imbarazzi!
 COOL di giorno, CUL per il resto della serata!
 IDROMASSAGGIO CALDO & SPA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## RED PARTY
+
+- **Data:** sabato 2 gennaio 2027
+- **Ora:** 16:00
+
+Il nuovo anno si tinge di rosso fuoco e le temperature salgono ancora
+Pizzo da capogiro, curve mozzafiato, sguardi infuocati
+La parola d’ordine della nottata è TRASGRESSIONE
+si provoca, si stuzzica, si osa e si dà libero sfogo alle fantasie più piccanti
+Dress code? ROSSO PASSIONE!
+Stupiscici indossando ciò che hai di più audace e trasgressivo
+Una festa per chi ama osare, rompere gli schemi, superare le inibizioni
+e vivere il piacere della trasgressione senza giudizi
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 PRANZO A BUFFET
 APERITIVO E SPRITZ
