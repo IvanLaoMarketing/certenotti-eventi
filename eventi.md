@@ -1,40 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 28/12/2026 23:34 (ora italiana)
+Ultimo aggiornamento: 29/12/2026 21:02 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## DAY SPA
-
-- **Data:** lunedi 28 dicembre 2026
-- **Ora:** 14:00
-
-Fuori fa freddo, ma dentro ti aspetta tutto il calore che desideri
-Concediti una pausa dalla routine e immergiti in un’oasi di relax,
-tra acqua calda, benessere e un’atmosfera avvolgente
-perfetta per lasciarsi coccolare
-E se hai voglia di rendere la tua esperienza ancora più intrigante il nostro privé è pronto ad
-accoglierti per vivere momenti speciali, tra intimità, complicità e un pizzico di trasgressione
-Quest’inverno, regalati il piacere di staccare da tutto,
-riscaldare i sensi e vivere emozioni piccanti
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA ID ROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -496,6 +464,38 @@ APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
 DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## TORTELLONE DAY & POMERIGGIO TRASGRESSIVO
+
+- **Data:** domenica 3 gennaio 2027
+- **Ora:** 10:00
+
+Una domenica per peccare di gola
+Tortelloni dorati pronti a tuffarsi in un mare di salse tutte da leccarsi i baffi
+Un boccone tira l’altro e resistere sarà praticamente impossibile
+Il menù non è l’unica tentazione
+C’è chi viene per i tortelloni, chi per le salse e chi…
+per assaggiare un po’ di…
+Una domenica da gustare lentamente con il palato in festa
+perché qui nessuno torna a casa a bocca asciutta
+COPPIE OMAGGIO dalle 10 alle 15
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
 PRIVÉ
 ~~~~
 Info costi
