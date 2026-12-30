@@ -1,39 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 29/12/2026 21:02 (ora italiana)
+Ultimo aggiornamento: 30/12/2026 07:40 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## SENSUAL SPA
-
-- **Data:** martedi 29 dicembre 2026
-- **Ora:** 14:00
-
-Il tempo rallenta… e il benessere prende il sopravvento
-Un rituale esclusivo pensato per lasciarti andare,
-immergendoti in un’atmosfera calda, avvolgente e ricca di emozioni
-Lasciati accompagnare in un’esperienza intensa e fuori dall’ordinario, dove relax, f
-ascino e sensualità si incontrano per regalarti una pausa speciale dal mondo
-Ogni martedì, dedicati a te.
-Al tuo relax, alle tue sensazioni e a tutto ciò che desideri vivere.
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -493,6 +462,41 @@ SAUNA E BAGNO TURCO
 VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## LA BEFANA VIEN DI NOTTE… CON LE MUTANDE TUTTE ROTTE
+
+- **Data:** martedi 5 gennaio 2027
+- **Ora:** 14:00
+
+E se la Befana quest’anno si presentasse con l’intimo in condizioni disperate?
+Care nostre BEFANE è arrivato il momento
+di dare l’addio alle vostre mutandine malconce
+COME FUNZIONA?
+Presentatevi con le vostre MUTANDE ROTTE, quelle vecchie, sdrucite
+e ormai senza speranza
+Lasciatele nella nostra speciale AMPOLLA DELLE MUTANDE DISPERATE …
+e preparatevi a ricevere un regalo intrigante!
+L’INTIMO NUOVO VE LO REGALIAMO NOI
+Niente rammendi, niente cuciture e niente scuse:
+si entra con le mutande rotte e si esce con un pizzico di seduzione in più
+VI ASPETTIAMO: LE MUTANDE VECCHIE LE METTETE VOI,
+QUELLE NUOVE VE LE METTIAMO NOI!
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
