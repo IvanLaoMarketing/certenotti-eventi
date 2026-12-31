@@ -1,44 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 30/12/2026 20:38 (ora italiana)
+Ultimo aggiornamento: 31/12/2026 07:35 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## ULTIME BOTTARELLE DELL’ANNO
-
-- **Data:** mercoledi 30 dicembre 2026
-- **Ora:** 14:00
-
-POKER TRASGRESSIVO • ORGE • GLORY HOLE • GANG BANG • POMPINI AL BUIO
-Una notte senza freni, dove la trasgressione è la vera protagonista
-Sarà una serata ad alto tasso di provocazione, tra poker piccante
-atmosfere proibite e giochi di seduzione che stuzzicano la fantasia
-Qui le carte si mischiano le maschere cadono
-e ogni bluff può nascondere una sorpresa
-Complicità, malizia e gioco
-per chi ama uscire dagli schemi e vivere la notte con audacia
-L’ultima occasione dell’anno per lasciarsi tentare,
-rompere la routine e brindare a un finale decisamente bollente
-Il tavolo è caldo
-Sei pronto a giocare la tua ultima mano?
-COPPIE OMAGGIO con PARTECIPO su MorenaSex
-VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA OMAGGIO per chi arriva entro le ore 18:00
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -500,6 +464,35 @@ PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
 CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## POMERIGGIO BISEX – POMPINI AL BUIO
+
+- **Data:** mercoledi 6 gennaio 2027
+- **Ora:** 10:00
+
+Voglia di trasgredire?
+Curiosità da soddisfare?
+Mercoledì da noi   le fantasie trovano spazio,  gli sguardi diventano inviti e   le
+tentazioni sono difficili da ignorare
+L’immaginazione corre tra giochi di seduzione, complicità e qualche peccaminosa
+sorpresa, i freni restano fuori dalla Privé mentre dentro, al buio ,
+ci si abbandona a un piacere libero e senza confini
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA OMAGGIO per chi arriva entro le ore 18:00
 PRIVÉ
 ~~~~
 Info costi
