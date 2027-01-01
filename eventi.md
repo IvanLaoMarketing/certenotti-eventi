@@ -1,6 +1,6 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 01/01/2027 08:03 (ora italiana)
+Ultimo aggiornamento: 01/01/2027 20:56 (ora italiana)
 
 Prossimi eventi: 10
 
