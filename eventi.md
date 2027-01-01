@@ -1,341 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 31/12/2026 20:55 (ora italiana)
+Ultimo aggiornamento: 01/01/2027 08:03 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## CRAZY CAPODANNO – LA NOTTE IN CUI TUTTO PUÒ SUCCEDERE
-
-- **Data:** giovedi 31 dicembre 2026
-- **Ora:** 14:00
-
-C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
-E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
-Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
-fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
-alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
-PREPARATEVI A UN CRAZY CAPODANNO!
-Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
-e atmosfere che accendono la fantasia.
-Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
-quella voglia irresistibile di lasciarsi sorprendere…
-IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
-ORE 14:00 – SPA, RELAX & COCCOLE
-Si parte con il piacere di staccare la spina!
-Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
-nell’atmosfera e risvegliare tutti i sensi
-DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
-Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
-Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
-ORE 21:00 – GRAN CENONE DI CAPODANNO
-Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
-per prepararsi al momento più atteso…
-MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
-Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
-inaugurare con il sorriso, la voglia di osare e tanta energia!
-DOPO LA MEZZANOTTE… NO LIMITS!
-La festa continua! Musica, seduzione, complicità, tentazioni
-e divertimento fino allo sfinimento
-DALLE ORE 14:00 INGRESSO + CENONE
-COPPIA 130€
-SINGOLO 180€
-SINGOLA 50€
-TRAV/TRANS 100€
-DALLE ORE 00:30 INGRESSO RIDOTTO
-COPPIA 50€
-SINGOLO 130€
-ORE 5:00 – DOLCE RISVEGLIO
-Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
-prima di salutare insieme l’alba del nuovo anno
-DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
-LUI – GENTLEMAN DI CLASSE
-Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
-LEI – FEMMINILITÀ SENZA FRENI
-Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
-CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
-DALLE ORE 19:00
-OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA CHIUSA
-CENONE SERVITO
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
-
----
-
-## CRAZY CAPODANNO – COPPIA INGRESSO+CENONE
-
-- **Data:** giovedi 31 dicembre 2026
-- **Ora:** 14:00
-
-C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
-E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
-Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
-fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
-alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
-PREPARATEVI A UN CRAZY CAPODANNO!
-Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
-e atmosfere che accendono la fantasia.
-Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
-quella voglia irresistibile di lasciarsi sorprendere…
-IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
-ORE 14:00 – SPA, RELAX & COCCOLE
-Si parte con il piacere di staccare la spina!
-Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
-nell’atmosfera e risvegliare tutti i sensi
-DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
-Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
-Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
-ORE 21:00 – GRAN CENONE DI CAPODANNO
-Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
-per prepararsi al momento più atteso…
-MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
-Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
-inaugurare con il sorriso, la voglia di osare e tanta energia!
-DOPO LA MEZZANOTTE… NO LIMITS!
-La festa continua! Musica, seduzione, complicità, tentazioni
-e divertimento fino allo sfinimento
-DALLE ORE 14:00 INGRESSO + CENONE
-COPPIA 130€
-DALLE ORE 00:30 INGRESSO RIDOTTO
-COPPIA 50€
-ORE 5:00 – DOLCE RISVEGLIO
-Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
-prima di salutare insieme l’alba del nuovo anno
-DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
-LUI – GENTLEMAN DI CLASSE
-Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
-LEI – FEMMINILITÀ SENZA FRENI
-Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
-CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
-DALLE ORE 19:00
-OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
-PRENOTA ORA IL TUO CAPODANNO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA CHIUSA
-CENONE SERVITO
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
-
----
-
-## CRAZY CAPODANNO – SINGOLO INGRESSO+CENONE
-
-- **Data:** giovedi 31 dicembre 2026
-- **Ora:** 14:00
-
-C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
-E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
-Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
-fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
-alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
-PREPARATEVI A UN CRAZY CAPODANNO!
-Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
-e atmosfere che accendono la fantasia.
-Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
-quella voglia irresistibile di lasciarsi sorprendere…
-IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
-ORE 14:00 – SPA, RELAX & COCCOLE
-Si parte con il piacere di staccare la spina!
-Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
-nell’atmosfera e risvegliare tutti i sensi
-DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
-Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
-Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
-ORE 21:00 – GRAN CENONE DI CAPODANNO
-Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
-per prepararsi al momento più atteso…
-MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
-Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
-inaugurare con il sorriso, la voglia di osare e tanta energia!
-DOPO LA MEZZANOTTE… NO LIMITS!
-La festa continua! Musica, seduzione, complicità, tentazioni
-e divertimento fino allo sfinimento
-DALLE ORE 14:00 INGRESSO + CENONE
-SINGOLO 180€
-DALLE ORE 00:30 INGRESSO RIDOTTO
-SINGOLO 130€
-ORE 5:00 – DOLCE RISVEGLIO
-Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
-prima di salutare insieme l’alba del nuovo anno
-DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
-LUI – GENTLEMAN DI CLASSE
-Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
-LEI – FEMMINILITÀ SENZA FRENI
-Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
-CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
-DALLE ORE 19:00
-OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
-PRENOTA ORA IL TUO CAPODANNO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA CHIUSA
-CENONE SERVITO
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
-
----
-
-## CRAZY CAPODANNO – SINGOLA INGRESSO+CENONE
-
-- **Data:** giovedi 31 dicembre 2026
-- **Ora:** 14:00
-
-C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
-E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
-Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
-fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
-alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
-PREPARATEVI A UN CRAZY CAPODANNO!
-Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
-e atmosfere che accendono la fantasia.
-Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
-quella voglia irresistibile di lasciarsi sorprendere…
-IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
-ORE 14:00 – SPA, RELAX & COCCOLE
-Si parte con il piacere di staccare la spina!
-Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
-nell’atmosfera e risvegliare tutti i sensi
-DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
-Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
-Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
-ORE 21:00 – GRAN CENONE DI CAPODANNO
-Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
-per prepararsi al momento più atteso…
-MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
-Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
-inaugurare con il sorriso, la voglia di osare e tanta energia!
-DOPO LA MEZZANOTTE… NO LIMITS!
-La festa continua! Musica, seduzione, complicità, tentazioni
-e divertimento fino allo sfinimento
-DALLE ORE 14:00 INGRESSO + CENONE
-SINGOLA 50€
-DALLE ORE 00:30 INGRESSO RIDOTTO
-SINGOLA 20€
-ORE 5:00 – DOLCE RISVEGLIO
-Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
-prima di salutare insieme l’alba del nuovo anno
-DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
-LUI – GENTLEMAN DI CLASSE
-Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
-LEI – FEMMINILITÀ SENZA FRENI
-Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
-CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
-DALLE ORE 19:00
-OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
-PRENOTA ORA IL TUO CAPODANNO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA CHIUSA
-CENONE SERVITO
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
-
----
-
-## CRAZY CAPODANNO – TRAV/TRANS INGRESSO+CENONE
-
-- **Data:** giovedi 31 dicembre 2026
-- **Ora:** 14:00
-
-C’È CHI A CAPODANNO ASPETTA LA MEZZANOTTE…
-E CHI NON VEDE L’ORA DI SCATENARE LA NOTTE!
-Quest’anno dimenticate il solito Capodanno… e lasciatevi trascinare da una notte
-fuori dagli schemi, dove il glamour incontra la trasgressione, l’eleganza lascia spazio
-alla seduzione e ogni desiderio può trasformarsi in un gioco tutto da vivere!
-PREPARATEVI A UN CRAZY CAPODANNO!
-Una notte di scintille, sguardi complici, incontri intriganti, sorrisi maliziosi
-e atmosfere che accendono la fantasia.
-Calici che si alzano, musica che fa vibrare l’ambiente, corpi che si muovono a ritmo e
-quella voglia irresistibile di lasciarsi sorprendere…
-IL PROGRAMMA DELLA NOTTE PIÙ FOLLE DELL’ANNO!
-ORE 14:00 – SPA, RELAX & COCCOLE
-Si parte con il piacere di staccare la spina!
-Vapori caldi, idromassaggio, relax e coccole… il modo perfetto per entrare
-nell’atmosfera e risvegliare tutti i sensi
-DALLE ORE 19:00 – APERITIVO & PRIMI BRINDISI
-Si accendono le luci, si riempiono i calici e cresce la voglia di divertirsi!
-Musica, nuove conoscenze, sorrisi e tanta complicità… la notte promette scintille!
-ORE 21:00 – GRAN CENONE DI CAPODANNO
-Una cena galante servita da assaporare, brindisi da condividere e l’atmosfera giusta
-per prepararsi al momento più atteso…
-MEZZANOTTE – IL COUNTDOWN DEI DESIDERI!
-Dieci, nove, otto… e poi BOOM! Calici in alto, baci, abbracci e un nuovo anno da
-inaugurare con il sorriso, la voglia di osare e tanta energia!
-DOPO LA MEZZANOTTE… NO LIMITS!
-La festa continua! Musica, seduzione, complicità, tentazioni
-e divertimento fino allo sfinimento
-DALLE ORE 14:00 INGRESSO + CENONE
-TRAV/TRANS 100€
-DALLE ORE 00:30 INGRESSO RIDOTTO
-TRAV/TRANS 50€
-ORE 5:00 – DOLCE RISVEGLIO
-Brioches calde per tutti! Perché anche le notti più folli meritano un finale dolcissimo…
-prima di salutare insieme l’alba del nuovo anno
-DRESS CODE: ELEGANZA, GLAMOUR & SEDUZIONE
-LUI – GENTLEMAN DI CLASSE
-Abito elegante, giacca, camicia impeccabile e dettagli ricercati.
-LEI – FEMMINILITÀ SENZA FRENI
-Abiti fascianti, scollature audaci, spacchi vertiginosi, trasparenze intriganti, pizzi preziosi e tacchi da capogiro.
-CRAZY CAPODANNO – NO LIMITS FINO ALLO SFINIMENTO!
-DALLE ORE 19:00
-OGNI ORA UN EVENTO DIVERSO PER ASPETTARE LA MEZZANOTTE!
-PRENOTA ORA IL TUO INGRESSO
-SAUNA E BAGNO TURCO
-VASCA IDROMASSAGGIO CALDA
-PISCINA FREDDA
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA CHIUSA
-CENONE SERVITO
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI DA LUNEDÌ A DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -499,6 +166,187 @@ Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
 APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## BLACK REUNION MILITARY SCHOOL
+
+- **Data:** venerdi 8 gennaio 2027
+- **Ora:** 14:00
+
+UNIFORMI PROVOCANTI
+SGUARDI INFUOCATI
+MUSCOLI SCOLPITI
+Il fascino della divisa incontra la trasgressione più audace…
+e le regole questa notte saranno infrante
+By Luca Ferrero & Ambra
+PREMIAZIONE AL MIGLIOR MILITARY BLACK
+Stile, fascino, carisma e personalità saranno sotto gli occhi attentissimi
+della nostra giuria
+IL VERDETTO SARÀ FEMMINILE
+LA SFIDA È APERTA.
+CHI CONQUISTERÀ LA CORONA?
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## MORENASEX OFFICIAL PARTY
+
+- **Data:** sabato 9 gennaio 2027
+- **Ora:** 11:00
+
+Una notte dove il glamour si intreccia con la provocazione
+dove gli occhi lanciano sfide
+e la voglia di trasgredire diventa irresistibile
+Una festa dedicata a chi ama OSARE , giocare con la seduzione e lasciarsi conquistare dal fascino del proibito…
+sempre con complicità e senza limiti
+SORPRESE MORENASEX!
+Durante la serata regaleremo esclusivi gadgets MorenaSex
+per rendere ancora più piccante il vostro ricordo
+DRESS CODE OBBLIGATORIO
+LEI: abiti aderenti, trasparenze maliziose, spacchi vertiginosi,
+lingerie raffinata e tacchi mozzafiato.
+LUI: completo scuro, camicia leggermente sbottonata
+e quel tocco di classe che non passa inosservato.
+Lasciati andare…
+MorenaSex ti aspetta
+DALLE ORE 20:30
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## AUFGUSS DAY
+
+- **Data:** domenica 10 gennaio 2027
+- **Ora:** 10:00
+
+Lasciati alle spalle la routine e vieni a goderti una giornata
+tra relax, malizia e complicità
+Preparati a lasciarti avvolgere da un’atmosfera calda e sensuale
+Tra sauna, rituali profumati agli oli essenziali
+scrub intriganti nel bagno turco e idromassaggio caldo,
+ogni momento diventa un’occasione per stuzzicare i sensi,
+incrociare sguardi complici e fare nuove conoscenze
+COPPIE OMAGGIO dalle 10 alle 15
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## ANIMAL INSTINCT – ORGIA AL BUIO
+
+- **Data:** mercoledi 13 gennaio 2027
+- **Ora:** 14:00
+
+Quando le luci si spengono, gli istinti si accendono
+Un’atmosfera avvolgente, luci quasi inesistenti, musica sensuale,
+corpi, sguardi indiscreti e desideri da liberare
+Nel buio tutto assume un altro significato
+Una presenza che ti sfiora
+Uno sguardo che ti provoca…
+Un incontro inatteso… Una fantasia che prende forma
+NESSUN TABÙ, SOLO VOGLIA DI OSARE
+Una notte dedicata agli amanti dell’erotismo, dello scambio di fantasie…
+e non solo quelle
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA OMAGGIO per chi arriva entro le ore 18:00
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## FREEDOM NIGHT PARTYAMICI MIEI QUI SI TROMBA
+
+- **Data:** venerdi 15 gennaio 2027
+- **Ora:** 14:00
+
+UNA NOTTE PER POCHI. E SOLO PER GLI INVITATI.
+ACCESSO ESCLUSIVAMENTE SU INVITO NON È UNA SERATA APERTA AL PUBBLICO. NON SI ENTRA SENZA INVITO.
+Una notte riservata a chi è stato personalmente invitato
+a vivere un’atmosfera più audace, libera e trasgressiva.
+PORTE CHIUSE. DESIDERI APERTI.
+Niente ingressi casuali, niente curiosi:
+solo invitati, complicità e voglia di osare.
+Party dalle 20:30
+Privé fino alle 04:00
+HAI L’INVITO⁉
+Allora sai dove devi andare
+Non ce l’hai? Questa notte non è per te
+COPPIE OMAGGIO con PARTECIPO su MorenaSex
+VALIDO SOLO PER COPPIE CON PROFILO COMPLETO
+IDROMASSAGGIO CALDO & SPA
+PISCINA FREDDA
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+APERTI DA LUNEDÌ A DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
