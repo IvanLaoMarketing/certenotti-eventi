@@ -1,45 +1,8 @@
 # Eventi in programma - Certe Notti Spa & Privee
 
-Ultimo aggiornamento: 01/01/2027 20:56 (ora italiana)
+Ultimo aggiornamento: 02/01/2027 19:29 (ora italiana)
 
 Prossimi eventi: 10
-
----
-
-## COOL… ANZI, CUL! IL 1° PARTY DELL’ANNO CHE SCALDA I SENSI
-
-- **Data:** venerdi 1 gennaio 2027
-- **Ora:** 10:00
-
-Due momenti, una sola notte… e tanta voglia di osare
-Il nuovo anno si inaugura con un evento speciale, provocante ed erotico
-Un viaggio in due momenti, tra calore, sensualità, complicità e trasgressione!
-Perché il 1° gennaio saremo COOL … ma soprattutto CUL
-AUFGUSS DAY
-Si comincia con il benessere, il calore delle saune, vapori profumati, essenze
-avvolgenti e rituali Aufguss per riscaldare corpo e sensi.
-Ci rilassiamo, ci scaldiamo e ci prepariamo… perché il bello deve ancora arrivare
-1° CUL PARTY
-Dopo esserci scaldati per bene, arriva il momento di cambiare atmosfera!
-Luci, musica, sensualità, malizia e tanta voglia di trasgredire.
-Un party piccante, ironico e provocante, dove il gioco delle parole diventa il gioco della
-serata e il divertimento non conosce imbarazzi!
-COOL di giorno, CUL per il resto della serata!
-IDROMASSAGGIO CALDO & SPA
-PISCINA FREDDA
-PRANZO A BUFFET
-APERITIVO E SPRITZ
-DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA SERVITA
-DISCO
-PRIVÉ
-~~~~
-Info costi
-Visita www.certenotti.eu nella sezione QUOTE
-~~~~
-APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
-* Quote già tesserati Assosex
-** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
 ---
 
@@ -159,7 +122,7 @@ VASCA IDROMASSAGGIO CALDA
 PISCINA FREDDA
 APERITIVO E SPRITZ
 DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
-CENA OMAGGIO per chi arriva entro le ore 18:00
+CENA servita
 PRIVÉ
 ~~~~
 Info costi
@@ -347,6 +310,38 @@ Info costi
 Visita www.certenotti.eu nella sezione QUOTE
 ~~~~
 APERTI DA LUNEDÌ A DOMENICA
+* Quote già tesserati Assosex
+** Le quote possono variare in qualsiasi momento senza alcun preavviso
+
+---
+
+## MISS TETTE WINTER
+
+- **Data:** sabato 16 gennaio 2027
+- **Ora:** 11:00
+
+L’INVERNO NON È MAI STATO COSÌ BOLLENTE
+Generose, provocanti, naturali o tutte da ammirare…
+Ogni forma è una meraviglia e ogni décolleté merita il suo momento di gloria
+Preparati a conquistare il palco con grinta, simpatia e tanta personalità
+1.000 € DI MONTEPREMI PER LE FINALISTE
+MISS TETTE WINTER 2027
+Il concorso più esplosivo della stagione
+SAUNA E BAGNO TURCO
+VASCA IDROMASSAGGIO CALDA
+PISCINA FREDDA
+PRANZO A BUFFET
+APERITIVO E SPRITZ
+DOPO ORE 20:00 SPA SEMPRE APERTA CON PISCINE IDROMASSAGGIO RISCALDATE
+CENA SERVITA
+DISCO
+PRIVÉ
+~~~~
+Info costi
+Visita www.certenotti.eu nella sezione QUOTE
+~~~~
+Tesseramento/Rinnovo annuale ASX (365 giorni) 30€ a persona
+APERTI MERCOLEDÌ VENERDÌ SABATO DOMENICA
 * Quote già tesserati Assosex
 ** Le quote possono variare in qualsiasi momento senza alcun preavviso
 
